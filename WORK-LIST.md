@@ -10,18 +10,20 @@
 
 ## Item 0 — First run: competitor study + bench + this list + catalog scaffold ✅ DONE (Dec 16, 2026)
 - COMPETITOR-STUDY.md written (top five studied; the category's biggest specialists FAIL Sam's 4.0+ Trustpilot bar and are competitors only, never sources).
-- Cleared bench established: FactoryPure 4.8 (program UNVERIFIED — item 2) · Northern Tool 4.2 + CJ Affiliate ~3% · Jackery 4.3 + program ≥5% · BLUETTI US 4.5 + program up to 10% · Champion Power Equipment 4.7 (brand to feature via cleared retailers; direct program UNVERIFIED).
+- Cleared bench established: FactoryPure 4.8 (program UNVERIFIED — item 2) · Northern Tool 4.2 + CJ Affiliate ~3% · Jackery 4.3 + program ≥5% · BLUETTI US 4.5 + program up to 10% · Champion Power Equipment 4.7 (brand to feature via cleared retailers; direct program check CLOSED Dec 16, 2026 — none exists).
 - Catalog scaffold built at `catalog/`: honestly-empty `deals.json` (0 records), README (schema + sourcing rules), `catalog-integrity.test.mjs` guard suite — run and recorded in the lane's first-run summary.
 
 ## Item 1 — Team design consultation (Tiffany's step, before any designing)
 - Per Sam's standing rule, the design goes to the team (ChatGPT + Claude + Gemini) BEFORE designing starts: store concept, the six lanes (Inverter Under $400 · Dual-Fuel · Home Backup · Whole-House Standby · Power Stations · Hurricane Prep Essentials), Houston storm-season framing, phone-first.
 - Chad creates all pictures (covers show a person using the product, per store rules); the team judges; nothing reaches Sam before the gate.
 
-## Item 2 — Bench confirmation pass (Rule #40 completion)
-- Confirm or close the two UNVERIFIED program checks: FactoryPure (affiliate program existence + network) and Champion Power Equipment (direct program, if any).
-- Confirm actual commission tiers at application for BLUETTI (Awin 5–10% tiered vs network 2–5% base listings disagree — the application answer governs) and Jackery (which network carries the best rate).
-- Re-verify each cleared source's Trustpilot score at build start (scores move; the bar doesn't).
-- Affiliate APPLICATIONS themselves ride Sam's standing application flow (Tiffany/Sam step) — the lane prepares the list, never applies.
+## Item 2 — Bench confirmation pass (Rule #40 completion) — 🟡 NEARLY DONE (Dec 16, 2026 confirmation pass; full record: BENCH-CONFIRMATION-2026-12-16.md)
+- ✅ **Champion Power Equipment direct program: CLOSED — none exists.** The online "Champion affiliate" listings are the apparel brand; Champion PE advertises a dealer program only. Champion stays a brand featured via cleared retailers.
+- ✅ **BLUETTI tiers resolved on the published record:** Awin's own merchant profile states tiered **5–10%**, 30-day cookie; other networks sit at a flat 5% base. Application route: **Awin**; the approved tier at application governs the final number.
+- ✅ **Jackery best route identified:** program on Awin / Impact / CJ / AvantLink; **Awin US publishes 5–10%** (30-day cookie) — apply there first; the approved offer governs.
+- ✅ **Trustpilot re-verified (Dec 16, 2026):** FactoryPure **4.8 (2,447)** read live · Northern Tool **4.2 (1,328)** · Jackery **4.3 (1,205)** · Champion **4.7 (109–111)** — all unchanged, all pass. BLUETTI US **4.5 (762)** held at its Nov 2026 reading (two independent checks); ⚠️ a fresh direct Trustpilot read of bluettipower.com is still owed at build start — never silently assumed.
+- 🟡 **FactoryPure program: public research EXHAUSTED, still unverified.** Two passes found no program, no network listing, no affiliate link on factorypure.com. It closes only via a **direct inquiry in the affiliate application batch** (Tiffany/Sam step — the lane never cold-contacts retailers). **Until it answers, FactoryPure is off the item-4 sourcing bench** (Northern Tool, Jackery, BLUETTI carry the first batch).
+- Affiliate APPLICATIONS themselves ride Sam's standing application flow (Tiffany/Sam step) — the lane prepares the list, never applies. Application list from this pass: BLUETTI via Awin · Jackery via Awin · Northern Tool via CJ (already known) · FactoryPure direct inquiry.
 
 ## Item 3 — Site scaffold in code (CODE FIRST)
 - GitHub repo under sammacford created at scaffold time (Tiffany step, per the CODE FIRST rule); site built in our own code, never inside Lovable; Lovable, if used at all, is landlord only.
