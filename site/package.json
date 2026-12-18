@@ -1,0 +1,1 @@
+{"name":"sam-mac-generator-deals-site","private":true,"scripts":{"build":"node build.mjs","test":"node --test tests/*.test.mjs"},"type":"module"}
