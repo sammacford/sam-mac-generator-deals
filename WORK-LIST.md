@@ -13,11 +13,13 @@
 - Cleared bench established: FactoryPure 4.8 (program UNVERIFIED — item 2) · Northern Tool 4.2 + CJ Affiliate ~3% · Jackery 4.3 + program ≥5% · BLUETTI US 4.5 + program up to 10% · Champion Power Equipment 4.7 (brand to feature via cleared retailers; direct program check CLOSED Dec 16, 2026 — none exists).
 - Catalog scaffold built at `catalog/`: honestly-empty `deals.json` (0 records), README (schema + sourcing rules), `catalog-integrity.test.mjs` guard suite — run and recorded in the lane's first-run summary.
 
-## Item 1 — Team design consultation (Tiffany's step, before any designing)
+## Item 1 — Team design consultation (Tiffany's step, before any designing) — ⏳ STILL OUTSTANDING (recorded Dec 17, 2026)
 - Per Sam's standing rule, the design goes to the team (ChatGPT + Claude + Gemini) BEFORE designing starts: store concept, the six lanes (Inverter Under $400 · Dual-Fuel · Home Backup · Whole-House Standby · Power Stations · Hurricane Prep Essentials), Houston storm-season framing, phone-first.
 - Chad creates all pictures (covers show a person using the product, per store rules); the team judges; nothing reaches Sam before the gate.
+- **Status Dec 17, 2026: NOT DONE — this is Tiffany's step and remains outstanding.** The item-3 scaffold was built to the item-3 prescription only (structure + components, plain semantic HTML) and makes no design/appearance decisions; appearance waits on this gate.
 
-## Item 2 — Bench confirmation pass (Rule #40 completion) — 🟡 NEARLY DONE (Dec 16, 2026 confirmation pass; full record: BENCH-CONFIRMATION-2026-12-16.md)
+## Item 2 — Bench confirmation pass (Rule #40 completion) — ✅ DONE (Dec 17, 2026; full record: BENCH-CONFIRMATION-2026-12-16.md)
+- ✅ **BLUETTI direct Trustpilot re-read — DONE Dec 17, 2026:** Trustpilot's own bluettipower.com profile read fresh at build start: **TrustScore 4.5 stars, 769 reviews** (displayed average 4.4 in some extracts) — the 4.5 rating still holds, above the 4.0 bar. BLUETTI stays on the bench. (BENCH-CONFIRMATION §6.) The only piece of item 2 that remains open anywhere is the FactoryPure direct inquiry, a Tiffany/Sam application-batch step; FactoryPure stays OFF the sourcing bench until it answers.
 - ✅ **Champion Power Equipment direct program: CLOSED — none exists.** The online "Champion affiliate" listings are the apparel brand; Champion PE advertises a dealer program only. Champion stays a brand featured via cleared retailers.
 - ✅ **BLUETTI tiers resolved on the published record:** Awin's own merchant profile states tiered **5–10%**, 30-day cookie; other networks sit at a flat 5% base. Application route: **Awin**; the approved tier at application governs the final number.
 - ✅ **Jackery best route identified:** program on Awin / Impact / CJ / AvantLink; **Awin US publishes 5–10%** (30-day cookie) — apply there first; the approved offer governs.
@@ -25,20 +27,26 @@
 - 🟡 **FactoryPure program: public research EXHAUSTED, still unverified.** Two passes found no program, no network listing, no affiliate link on factorypure.com. It closes only via a **direct inquiry in the affiliate application batch** (Tiffany/Sam step — the lane never cold-contacts retailers). **Until it answers, FactoryPure is off the item-4 sourcing bench** (Northern Tool, Jackery, BLUETTI carry the first batch).
 - Affiliate APPLICATIONS themselves ride Sam's standing application flow (Tiffany/Sam step) — the lane prepares the list, never applies. Application list from this pass: BLUETTI via Awin · Jackery via Awin · Northern Tool via CJ (already known) · FactoryPure direct inquiry.
 
-## Item 3 — Site scaffold in code (CODE FIRST)
-- GitHub repo under sammacford created at scaffold time (Tiffany step, per the CODE FIRST rule); site built in our own code, never inside Lovable; Lovable, if used at all, is landlord only.
+## Item 3 — Site scaffold in code (CODE FIRST) — ✅ DONE locally (Dec 17, 2026)
+- GitHub repo under sammacford created at scaffold time (Tiffany step, per the CODE FIRST rule); site built in our own code, never inside Lovable; Lovable, if used at all, is landlord only. — **Repo creation NOT done by the lane (Tiffany's step, still outstanding); local code + local commits only.**
 - Structure: home (lane doors first), six lane pages, deal card component (name, brand, was/now price, floored % off badge, check date, "who this fits" line, cleared-retailer link), About (how prices are verified), footer with socials registry (verified-only, starts empty — same pattern as the other store lanes).
 - Catalog-integrity guard suite from `catalog/` moves into the repo and runs in its test suite from the first commit.
+- **Built Dec 17, 2026 at `site/`:** `src/catalog.mjs` (six lanes, floored badge math, CO safety line), `src/render.mjs` (home with the six lane doors first, six lane pages, the deal card exactly as prescribed, About, footer rendering only verified socials), `data/socials.json` (registry starts EMPTY), `build.mjs` (renders `dist/` — home, about, 6 lane pages — from `catalog/deals.json`). Guard suite moved into `site/tests/` (catalog copy retained; both run). **Tests: catalog suite 5/5 in `catalog/` and 11/11 in `site/` (guard + site tests), all green; build verified.** No design/appearance decisions were made — item 1 is still outstanding (above).
 
-## Item 4 — First verified catalog batch
+## Item 4 — First verified catalog batch — 🟡 PARTIAL, honestly counted (Dec 17, 2026)
 - Source the first batch ONLY from cleared sources (Northern Tool, Jackery, BLUETTI at clearance; FactoryPure once item 2 clears its program).
 - Every record click-verified at card price through Tiffany's browser pass before it displays; check date stamped per record.
 - Lane floors for the first full shelf (lane-set, honest minimums — never lowered silently): each of the six lanes ≥ 10 records before the store is called stocked; total first shelf target 100+ verified deals.
 - A 429 from the fetch service is a HARD STOP for that pass — records go on a named set-aside list, never guessed, and the daily 10 AM fleet / next pass owns the catch-up.
+- **Batch landed Dec 17, 2026: 4 verified records, all BLUETTI, all Power Stations lane, all checkedDate 2026-12-17** — AC180 ($499 / was $549) · AC200L ($1,099 / was $1,999) · AC60 ($599 / was $699) · Elite 100 V2 + 200W Solar Kit ($699 / was $729). Each price pair was read on BLUETTI's own product page this pass. Guard suite green (5/5) on the batch. **Per-lane counts: power-stations 4 · inverter-under-400 0 · dual-fuel 0 · home-backup 0 · whole-house-standby 0 · hurricane-prep 0. Total 4 — the floors (≥10/lane, 100+ shelf) are NOT met and are not lowered; the store is not stocked yet.**
+- **Why so few — the wasPrice rule did its job:** the schema requires a verified regular price alongside the current price. In this pass's page fetches, only BLUETTI product pages exposed both prices in the fetched page. No 429/rate-limit was hit on any source.
+- **SET-ASIDE LIST — "no-verifiable-regular-price" (named Dec 17, 2026; owned by the next pass / daily 10 AM fleet once live):** Northern Tool products whose pages were read and showed current price only, no regular price — WEN 56250i ($374.99), WEN 56125i ($397.99), WEN 56250iX ($395.00), A-iPower GXS1700i ($329.99), Sportsman GEN1000I ($249.99), Powermate P0080501 ($369.99), Champion 200962 ($729.99), Champion 201183 ($585.00), Champion 201505 ($984.99), Champion 201297 ($689.99), Champion 201120 ($1,099.99), Champion 200977 ($699.99), Champion 201254 ($839.99), Champion 201417 ($1,999.00) — these need Tiffany's live-browser pass (Northern Tool renders prices client-side; see COMPETITOR-STUDY #4) before any can be carded. Jackery Explorer 1000 v2 ($559), Explorer 2000 v2 ($999), Explorer 100D ($119) — current price verified on Jackery's own pages, no regular price shown there. BLUETTI Elite 300 ($1,299), Elite 200 V2 ($949), Elite 30 V2 ($289.99), 200W Portable Solar Panel ($399) — same reason.
+- **SET-ASIDE LIST — "sold-out-or-stale" (named Dec 17, 2026):** BLUETTI AC70P ($479 / was $699 — page marked the model sold out at check) · BLUETTI EB3A (discontinued, sold out) · BLUETTI Apex 300 ($1,499 / was $1,699 — only a stale Nov 19, 2026 crawl of the page was available this pass, not a fresh read). None carded; re-check next pass.
 
-## Item 5 — Sizing & safety content (the trust layer)
+## Item 5 — Sizing & safety content (the trust layer) — ✅ DONE (Dec 17, 2026)
 - Plain-English sizing guide per lane (what a 2,000W inverter actually runs; dual-fuel trade-offs; standby vs portable) — factual, sourced from manufacturer specs on the cleared retailers' own pages, no invented claims.
 - Safety floor on every standby/portable card: carbon-monoxide warning line (generators outdoors only) — stated plainly, never buried.
+- **Written Dec 17, 2026 at `site/content/sizing-and-safety.md`:** one sourced section per lane (surge vs rated watts; inverter THD figures from the WEN 56250i listing; dual-fuel gas-vs-propane ratings from Champion's 201505 listing; standby automatic-start / LP-vs-NG ratings from Generac's Northern Tool listings; the runtime formula BLUETTI prints on its own pages), nine cited source pages, and the safety floor. The CO line is also built into the deal-card component for every fuel lane (`site/src/catalog.mjs` CO_SAFETY_LINE) and pinned by a site test.
 
 ## Item 6 — Domain (Sam/Tiffany step)
 - Candidate name on record: sammacgeneratordeals.com — availability NOT verified this run (no registry check completed); re-verify at purchase time. Purchase is a Sam/Tiffany step at GoDaddy only; the lane invents no address and links nothing until the domain is live.
@@ -62,3 +70,19 @@
 - Domain purchase (item 6) — Sam/Tiffany step.
 - Affiliate applications (item 2 output feeds them) — Sam's standing flow.
 - Nothing else on this list waits on Sam; blockers report to Tiffany only.
+
+---
+
+## List-end state (Dec 17, 2026 lane run — where this lane stops)
+
+Done by this lane: item 0 ✅ (prior) · item 2 ✅ (BLUETTI re-read landed; §6 of BENCH-CONFIRMATION) · item 3 ✅ locally (scaffold + guard suite in site tests, 11/11 green) · item 4 🟡 partial (4 verified records, Power Stations only; floors not met; two named set-aside lists above own the catch-up) · item 5 ✅ (sizing & safety content, sourced).
+
+Remaining, with owners:
+- **Item 1 — team design consultation: Tiffany's step, still outstanding.** No design work starts before it.
+- **Item 3 remainder — GitHub repo under sammacford: Tiffany's step.** Local code + local commits only until then; no push, no publish by the lane.
+- **Item 4 remainder — the two set-aside lists + the road to ≥10/lane and 100+:** next catalog pass (lane/Tiffany browser pass for Northern Tool's client-side prices; daily 10 AM fleet once the store is live).
+- **Item 6 — domain (sammacgeneratordeals.com, availability unverified): Sam/Tiffany step.**
+- **Item 7 — brand accounts (Facebook Page, Instagram, Pinterest): Tiffany live steps.** The verified-only registry is built and empty.
+- **Item 8 — Sam Mac Savings card: later step, when the store is stocked and verified** (it is not stocked yet — 4 records).
+- **Item 9 — finish pass: after the shelf is stocked** (every control clicked, prices re-verified fresh, counts matched).
+- **Item 10 — PREMIUM FINISH GATE: Tiffany's, centrally sequenced.** This lane stops here and reports to Tiffany, per the list's own rule.
