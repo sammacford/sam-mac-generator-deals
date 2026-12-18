@@ -49,3 +49,13 @@
 - **FactoryPure direct inquiry** — rides the affiliate application batch (Tiffany/Sam step). Until it answers yes, FactoryPure is off the sourcing bench.
 - **BLUETTI direct Trustpilot re-read** — a 2-minute check at build start (item 3/4 opening), noted so it is never silently assumed.
 - Everything else in item 2 is answered above: Champion closed, BLUETTI/Jackery application routes named, scores re-verified.
+
+---
+
+## 6. BLUETTI direct Trustpilot re-read — DONE (Dec 17, 2026, build start)
+
+The owed fresh direct read was taken at build start (Dec 17, 2026 CT; Trustpilot's own profile page for bluettipower.com, crawled 2026-12-18 05:59 UTC):
+
+- **BLUETTI US (bluettipower.com): TrustScore 4.5 stars, 769 reviews** (the profile's displayed average reads 4.4 in some extracts; the TrustScore star rating is 4.5). Up from the Nov 2026 base of 762 — the base is growing and the rating **still holds at 4.5, well above the 4.0 bar**.
+- **Verdict: BLUETTI STAYS on the cleared bench** and carried part of the item-4 first batch. The separate bluetti.com profile (3.9) remains, as before, NOT the governing profile.
+- With this read, **WORK-LIST item 2 is complete** except the FactoryPure direct inquiry, which remains a Tiffany/Sam application-batch step; FactoryPure stays OFF the sourcing bench until it answers.

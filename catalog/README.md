@@ -1,6 +1,6 @@
 # Sam Mac Generator Deals — Catalog
 
-**State: HONESTLY EMPTY — 0 records.** The store has never been built. No record enters this file until it is click-verified at card price on a cleared retailer's own page (see `../COMPETITOR-STUDY.md` for the bench and `../WORK-LIST.md` item 4 for the first batch).
+**State (Dec 17, 2026): 4 verified records — first batch, partial.** All 4 are BLUETTI power stations, each price + regular price read on BLUETTI's own product page on 2026-12-17. The lane floors (each lane ≥10, shelf 100+) are NOT met yet; the set-aside list of products whose pages did not expose a verifiable regular price (or were sold out / stale) lives in `../WORK-LIST.md` item 4. No record enters this file until it is click-verified at card price on a cleared retailer's own page (see `../COMPETITOR-STUDY.md` for the bench and `../WORK-LIST.md` item 4 for the first batch).
 
 ## Record schema
 
