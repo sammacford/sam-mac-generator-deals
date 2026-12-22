@@ -10,7 +10,7 @@ Get the affiliate applications in, stock the first verified batch, and have the 
 Affiliate commissions: Northern Tool via CJ (~3%), Jackery and BLUETTI via Awin (5–10% tiers). FactoryPure stays OFF the sourcing bench until its program is verified — public research is exhausted; it closes only through the application batch. Champion Power Equipment has no affiliate program at all and is featured only through cleared retailers.
 
 ## PROFIT STATE TODAY
-Never built: no site, no domain, no shelf — the catalog is honestly empty (guard suite 5/5). Earnings: **$0**. What exists: the competitor study, a confirmed bench (Northern Tool 4.2 · Jackery 4.3 · BLUETTI 4.5 · FactoryPure 4.8 ratings re-verified Dec 16, 2026), and the application routes mapped. The big category specialists (Power Equipment Direct 2.4, Electric Generators Direct 1.9, Norwall 2.2) fail the bar and are competitors only, never sources.
+Never built as a live site: no domain, nothing published — but the codebase now lives in Sam's GitHub (sammacford/sam-mac-generator-deals, pushed Dec 22, 2026) and the catalog holds 4 verified BLUETTI records from the Dec 17 batch (guard/integrity suite 5/5). Earnings: **$0**. What exists: the competitor study, a confirmed bench (Northern Tool 4.2 · Jackery 4.3 · BLUETTI 4.5 · FactoryPure 4.8 ratings re-verified Dec 16, 2026), and the application routes mapped. The big category specialists (Power Equipment Direct 2.4, Electric Generators Direct 1.9, Norwall 2.2) fail the bar and are competitors only, never sources.
 
 ## THE SMALLEST FIRST REVENUE STEP
 The affiliate application batch inside Sam's CJ and Awin accounts (a Tiffany/Sam step): approved programs turn the mapped bench into cardable, paying links.
@@ -27,6 +27,7 @@ Tendwell email for storm-season alerts and the store letter (own signups only); 
 
 ## DAILY STATUS LINE
 - Dec 17, 2026 — Never built; bench confirmed, catalog empty by honesty. Applications are the gate. Earned today: $0.
+- Dec 22, 2026 — Codebase processed on Sam's explicit go-ahead ("Yes — process the Generator Deals codebase," Dec 22, 2026 2:53 PM CT): GitHub repo created and pushed — https://github.com/sammacford/sam-mac-generator-deals (master @ de17abf, ls-remote verified). Catalog holds 4 verified BLUETTI records (Dec 17 batch); catalog-integrity suite 5/5. Not published to any live site yet. Earned today: $0.
 
 ## SOCIAL PRESENCE — every source it can be on (Sam, Dec 17, 2026)
 No accounts exist — the store itself is never built yet; these stand up with the store.

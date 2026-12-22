@@ -86,3 +86,15 @@ Remaining, with owners:
 - **Item 8 — Sam Mac Savings card: later step, when the store is stocked and verified** (it is not stocked yet — 4 records).
 - **Item 9 — finish pass: after the shelf is stocked** (every control clicked, prices re-verified fresh, counts matched).
 - **Item 10 — PREMIUM FINISH GATE: Tiffany's, centrally sequenced.** This lane stops here and reports to Tiffany, per the list's own rule.
+
+---
+
+## Update — Dec 22, 2026: GitHub repo connected and codebase pushed (Sam's explicit go-ahead)
+
+- **Owner approval on record:** the codebase sat behind the execution-risk gate (same pattern as the Dec 13 / Dec 18, 2026 cloned-store-repo approvals). On Dec 22, 2026 at 2:53 PM CT, Sam Mac Ford personally approved in this chat, in his own words: **"Yes — process the Generator Deals codebase."** The gate condition is satisfied; processing proceeded on that word.
+- **Repo created:** https://github.com/sammacford/sam-mac-generator-deals (public, under Sam's account, matching the portfolio pattern). Item 3's remainder ("GitHub repo under sammacford") is now CLOSED.
+- **Push verified:** local HEAD `de17abf` pushed to `master`; `git ls-remote origin HEAD` = `de17abf1d5d1d6134d044d5f394eb6e4e690ace6` — remote HEAD = local HEAD, exact match.
+- **Catalog state (unchanged by this pass):** `catalog/deals.json` holds the **4 verified BLUETTI records** from the Dec 17, 2026 batch (all Power Stations lane, checkedDate 2026-12-17) — AC180 ($499 / was $549) · AC200L ($1,099 / was $1,999) · AC60 ($599 / was $699) · Elite 100 V2 + 200W Solar Kit ($699 / was $729). Floors (≥10/lane, 100+ shelf) still NOT met; the store is not stocked yet and nothing was published to a live site in this pass.
+- **Catalog-integrity check:** `catalog/catalog-integrity.test.mjs` run Dec 22, 2026 — **5/5 pass, 0 fail** (parses, cleared-bench retailers only, unique ids/urls, full fact set, honest badge math).
+- **Batch plan reference:** the first verified catalog batch plan stands as prepared in Item 4 above — the 4 landed BLUETTI records plus the two named set-aside catch-up lists (Tier A re-checks: BLUETTI Elite 300 / Elite 200 V2 / Elite 30 V2 / 200W panel / AC70P / Apex 300; Jackery Explorer 1000 v2 / 2000 v2 / 100D) on the road to ≥10 per lane. Next catalog pass works from those lists.
+- **Still open (unchanged owners):** item 1 team design consultation (Tiffany) · item 4 remainder — set-aside catch-up (lane/Tiffany) · item 6 domain (Sam/Tiffany) · items 7–10 in sequence.
